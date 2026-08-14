@@ -4,8 +4,22 @@ Automated code enhancement and generation tool.
 
 ## Getting Started
 
+### Initial Setup
+
+Run the startup script to configure your shell profile (.bashrc/.zshrc):
+
 ```bash
-./codeen.sh
+./startup.sh
+```
+
+This will automatically add the Codeen source to your shell configuration.
+
+### Using Codeen
+
+After setup, you can use the Codeen functions in your terminal:
+
+```bash
+codeen  # Run Codeen
 ```
 
 ## Features
