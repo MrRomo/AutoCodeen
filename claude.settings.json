@@ -1,0 +1,11 @@
+{
+  "model": "haiku",
+  "alwaysThinkingEnabled": false,
+  "effortLevel": "high",
+  "tui": "fullscreen",
+  "preferredNotifChannel": "kitty",
+  "feedbackSurveyState": {
+    "lastShownTime": 1754747939543
+  },
+  "switchModelsOnFlag": false
+}
