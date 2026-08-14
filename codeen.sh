@@ -1,5 +1,12 @@
 codeen() {
-  local repo_dir="$HOME/code/codeen"
+  local script_path
+  if [ -n "${ZSH_VERSION:-}" ]; then
+    script_path="${(%):-%x}"
+  else
+    script_path="${BASH_SOURCE[0]}"
+  fi
+  local repo_dir
+  repo_dir="$(cd "$(dirname "$script_path")" && pwd)"
   local claude_settings="$HOME/.claude/settings.json"
   local codeen_settings="$repo_dir/codeen.settings(claude).json"
   local default_settings="$repo_dir/claude.settings.json"

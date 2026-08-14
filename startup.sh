@@ -6,7 +6,7 @@
 set -e
 
 SCRIPT_DIR="$(cd "$(dirname "${BASH_SOURCE[0]}")" && pwd)"
-CODEEN_SOURCE="source \"\$HOME/code/codeen/codeen.sh\""
+CODEEN_SOURCE="source \"$SCRIPT_DIR/codeen.sh\""
 CODEEN_COMMENT="# Codeen App Management Functions"
 
 setup_shell() {
